@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(ls -la /c/Users/SSAFY/eunjoo/S14P21B208/teeth-cure/frontend/app/src/main/res/drawable*)"
-    ]
-  }
-}
