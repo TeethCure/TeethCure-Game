@@ -1,6 +1,6 @@
 import http from 'k6/http';
 import {check, sleep} from 'k6';
-import {CONFIG} from '../common/config.js';
+import {CONFIG, getTestPassword} from '../common/config.js';
 
 export const options = {
   // 💡 DB 락(Lock)이나 병목을 방지하기 위해 1명의 가상 유저(VU)가 순차적으로 실행합니다.
@@ -17,7 +17,7 @@ export default function () {
   // 서연 님이 알려주신 바디 형식에 맞게 데이터 세팅
   const payload = JSON.stringify({
     userId: `test${currentId}`,
-    password: "password1!@"
+    password: getTestPassword()
   });
 
   const params = {

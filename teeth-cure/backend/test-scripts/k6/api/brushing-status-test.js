@@ -1,6 +1,6 @@
 import http from 'k6/http';
 import {check, sleep} from 'k6';
-import {CONFIG} from '../common/config.js';
+import {CONFIG, getTestPassword} from '../common/config.js';
 
 export const options = {
   vus: 100,
@@ -17,7 +17,7 @@ export function setup() {
 
     const loginPayload = JSON.stringify({
       userId: `test${i}`,
-      password: "password1!@"
+      password: getTestPassword()
     });
 
     const loginRes = http.post(loginUrl, loginPayload, {

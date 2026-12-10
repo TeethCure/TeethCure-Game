@@ -2,6 +2,14 @@
 export const CONFIG = {
   BASE_URL: 'https://j14b208.p.ssafy.io',
 
-  // Bearer 글자는 빼고 뒤의 실제 암호화된 토큰 값
-  BEARER_TOKEN: 'eyJhbGciOiJIUzUxMiJ9.eyJhY2NvdW50SWQiOjEsImlhdCI6MTc3MzgwOTA1MywiZXhwIjoxNzg5MzYxMDUzfQ.iCeLMDC6VGl5nWpLfwYDyi0wfErWVPds_cYytZsFyzTuYkLldT_RgJ14giK7XQOXANNf-uqeI-ByV5TBjB-cgQ',
+  // Bearer 접두어를 제외한 토큰을 실행 환경에서 받습니다.
+  BEARER_TOKEN: __ENV.BEARER_TOKEN || '',
 };
+
+export function getTestPassword() {
+  const password = __ENV.TEST_PASSWORD;
+  if (!password) {
+    throw new Error('TEST_PASSWORD 환경변수를 설정해주세요.');
+  }
+  return password;
+}

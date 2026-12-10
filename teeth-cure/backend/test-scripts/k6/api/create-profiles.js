@@ -1,6 +1,6 @@
 import http from 'k6/http';
 import {check, sleep} from 'k6';
-import {CONFIG} from '../common/config.js';
+import {CONFIG, getTestPassword} from '../common/config.js';
 
 export const options = {
   // DB 부하를 막기 위해 1명이 순차적으로 100번 실행
@@ -11,7 +11,7 @@ export const options = {
 export default function () {
   const currentId = __ITER + 1;
   const userId = `test${currentId}`;
-  const password = "password1!@";
+  const password = getTestPassword();
 
   // =================================================================
   // 1. 로그인 API 호출 (JWT 토큰 획득)
