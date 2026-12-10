@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="496" viewBox="0 0 1280 496" role="img" aria-labelledby="title desc">
+  <title id="title">티스큐어 서비스 여정</title>
+  <desc id="desc">모험 선택, 양치 게임, 캐릭터 구출, 기록 쌓기로 이어지는 네 단계의 서비스 흐름</desc>
+  <defs>
+    <linearGradient id="mint" x2="0" y2="1"><stop stop-color="#e1faf0"/><stop offset="1" stop-color="#f5fcf8"/></linearGradient>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e4f3ff"/><stop offset="1" stop-color="#f6faff"/></linearGradient>
+    <linearGradient id="rose" x2="0" y2="1"><stop stop-color="#ffe9f0"/><stop offset="1" stop-color="#fff8fa"/></linearGradient>
+    <linearGradient id="butter" x2="0" y2="1"><stop stop-color="#fff4cf"/><stop offset="1" stop-color="#fffdf5"/></linearGradient>
+    <linearGradient id="planet" x2="0.8" y2="1"><stop stop-color="#a8ead5"/><stop offset="1" stop-color="#68cdb7"/></linearGradient>
+    <linearGradient id="tooth" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#eaf6ff"/></linearGradient>
+  </defs>
+  <rect width="1280" height="496" rx="28" fill="#fff"/>
+  <g font-family="Apple SD Gothic Neo, Noto Sans KR, Malgun Gothic, sans-serif">
+    <rect x="32" y="28" width="100" height="28" rx="14" fill="#e9f8f0"/>
+    <text x="82" y="47" font-size="13" font-weight="700" text-anchor="middle" fill="#29866b" letter-spacing="1">TEETHCURE</text>
+    <text x="32" y="108" font-size="37" font-weight="800" fill="#233d39">양치하고, 구하고, 기록해요.</text>
+    <text x="1248" y="103" font-size="17" text-anchor="end" fill="#758a85">매일의 양치를 작은 모험으로</text>
+
+    <rect x="32" y="140" width="268" height="300" rx="26" fill="url(#mint)" stroke="#d8eee3"/>
+    <rect x="348" y="140" width="268" height="300" rx="26" fill="url(#sky)" stroke="#dceaf6"/>
+    <rect x="664" y="140" width="268" height="300" rx="26" fill="url(#rose)" stroke="#f4dfe7"/>
+    <rect x="980" y="140" width="268" height="300" rx="26" fill="url(#butter)" stroke="#eee6cf"/>
+
+    <g font-size="13" font-weight="800" letter-spacing="1">
+      <text x="54" y="172" fill="#42997c">01 · EXPLORE</text>
+      <text x="370" y="172" fill="#598eb8">02 · PLAY</text>
+      <text x="686" y="172" fill="#bf7292">03 · RESCUE</text>
+      <text x="1002" y="172" fill="#ae914c">04 · COLLECT</text>
+    </g>
+
+    <!-- A tiny planet, islands and a destination flag. -->
+    <g transform="translate(166 252)">
+      <ellipse cy="57" rx="59" ry="8" fill="#c6e7db" opacity=".55"/>
+      <circle r="56" fill="url(#planet)" stroke="#49ac94" stroke-width="2.5"/>
+      <path d="M-42-26 Q-24-49-4-40 L7-23-7-9-27-13-39 3-52-9Z" fill="#f9f4ca"/>
+      <path d="M17 3 Q33-9 48 4 L50 22 34 38 26 49 12 40 6 21Z" fill="#f9f4ca"/>
+      <path d="M-65 7 Q-3 47 68-8" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9"/>
+      <path d="M-65 7 Q-3 47 68-8" fill="none" stroke="#a9d9e4" stroke-width="2" stroke-linecap="round"/>
+      <path d="M19-33 V-65" stroke="#438c7b" stroke-width="3" stroke-linecap="round"/>
+      <path d="M20-65 L45-58 20-48Z" fill="#ffb6a6" stroke="#df8f81" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M-70-40v12m-6-6h12M66 30v10m-5-5h10" stroke="#62b8a0" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="60" cy="-46" r="4" fill="#ffd18f"/>
+    </g>
+
+    <!-- Tooth and toothbrush: a game action, not a clinical measurement. -->
+    <g transform="translate(482 251)">
+      <ellipse cy="58" rx="58" ry="8" fill="#d1e4f5" opacity=".6"/>
+      <path d="M-8-39 C-41-58-67-28-48 4 C-42 15-43 51-28 53 C-14 55-18 20-6 20 C6 20 2 55 16 53 C31 51 29 17 35 3 C52-29 27-54-8-39Z" fill="url(#tooth)" stroke="#79a7c5" stroke-width="3" stroke-linejoin="round"/>
+      <ellipse cx="-25" cy="-10" rx="3" ry="4" fill="#52748d"/><ellipse cx="10" cy="-10" rx="3" ry="4" fill="#52748d"/>
+      <path d="M-16 0q8 8 16 0" fill="none" stroke="#52748d" stroke-width="2.5" stroke-linecap="round"/>
+      <g transform="translate(35 7) rotate(27)">
+        <rect x="-6" y="-36" width="13" height="83" rx="6" fill="#ffaeb9" stroke="#d87e92" stroke-width="2.5"/>
+        <rect x="-10" y="-53" width="22" height="35" rx="6" fill="#fff" stroke="#79a7c5" stroke-width="2.5"/>
+        <path d="M-5-45h12m-12 7h12m-12 7h12" stroke="#9ed5e6" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <circle cx="-47" cy="-48" r="7" fill="#fff" stroke="#aed5e9" stroke-width="2"/>
+      <circle cx="48" cy="-51" r="4" fill="#fff" stroke="#aed5e9" stroke-width="2"/>
+      <path d="M-63 17v12m-6-6h12" stroke="#8abed8" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- A rescued character with a celebratory sparkle. -->
+    <g transform="translate(798 253)">
+      <ellipse cy="56" rx="58" ry="8" fill="#ecd0dc" opacity=".6"/>
+      <path d="M-39 1 Q-64-15-50-29 Q-41-38-30-29 Q-30-55-12-54 Q0-54 3-39 Q18-60 32-48 Q43-38 33-25 Q59-30 61-10 Q61 5 42 9 Q53 29 38 38 Q27 46 12 35 Q-2 56-16 42 Q-26 33-20 23 Q-48 32-51 16 Q-53 7-39 1Z" fill="#ffdce9" stroke="#d58ca9" stroke-width="2.5"/>
+      <ellipse cy="1" rx="34" ry="31" fill="#fffafc"/>
+      <ellipse cx="-12" cy="-3" rx="4" ry="5" fill="#875b76"/><ellipse cx="12" cy="-3" rx="4" ry="5" fill="#875b76"/>
+      <ellipse cx="-23" cy="8" rx="7" ry="4" fill="#ffbfce"/><ellipse cx="23" cy="8" rx="7" ry="4" fill="#ffbfce"/>
+      <path d="M-7 7q7 10 14 0" fill="none" stroke="#875b76" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M-15-36l-5-17 15 8 8-15 8 15 15-8-5 17Z" fill="#ffe09b" stroke="#d8af5f" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M-66-38l4-10 4 10 10 4-10 4-4 10-4-10-10-4Z" fill="#f5c872"/>
+      <path d="M60 27l3-8 3 8 8 3-8 3-3 8-3-8-8-3Z" fill="#f5c872"/>
+    </g>
+
+    <!-- A personal calendar of small achievements. -->
+    <g transform="translate(1114 251)">
+      <ellipse cy="59" rx="59" ry="8" fill="#e9dfbf" opacity=".55"/>
+      <rect x="-51" y="-40" width="102" height="94" rx="15" fill="#fffef9" stroke="#c5ad70" stroke-width="2.5"/>
+      <path d="M-50-21q0-18 15-18h70q15 0 15 18v9H-50Z" fill="#ffe09b"/>
+      <path d="M-27-48v20m54-20v20" stroke="#b49b63" stroke-width="5" stroke-linecap="round"/>
+      <g fill="#f0e8ce"><rect x="-33" y="0" width="14" height="12" rx="4"/><rect x="-7" y="0" width="14" height="12" rx="4"/><rect x="19" y="0" width="14" height="12" rx="4"/><rect x="-33" y="23" width="14" height="12" rx="4"/></g>
+      <path d="M1 24C-8 11-23 22 1 38 25 22 10 11 1 24Z" fill="#f7a8b6"/>
+      <circle cx="44" cy="40" r="20" fill="#c5ebd9" stroke="#8cbea5" stroke-width="2"/>
+      <path d="M35 40l6 6 12-13" fill="none" stroke="#4c9276" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-65-31v12m-6-6h12" stroke="#d5b77a" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+
+    <g fill="#fff" stroke="#e4ebe8" stroke-width="1.5">
+      <circle cx="324" cy="281" r="16"/><circle cx="640" cy="281" r="16"/><circle cx="956" cy="281" r="16"/>
+    </g>
+    <g fill="none" stroke="#a5b8b0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M320 276l5 5-5 5M636 276l5 5-5 5M952 276l5 5-5 5"/>
+    </g>
+    <g font-size="26" font-weight="800" text-anchor="middle" fill="#29433d">
+      <text x="166" y="350">모험 선택</text><text x="482" y="350">양치 게임</text><text x="798" y="350">캐릭터 구출</text><text x="1114" y="350">기록 쌓기</text>
+    </g>
+    <g font-size="18" text-anchor="middle" fill="#6d807a">
+      <text x="166" y="386">모험할 지역과<tspan x="166" dy="26">캐릭터를 골라요</tspan></text>
+      <text x="482" y="386">가이드를 따라 닦고<tspan x="482" dy="26">게임을 진행해요</tspan></text>
+      <text x="798" y="386">캐릭터를 정화하고<tspan x="798" dy="26">친구들을 모아요</tspan></text>
+      <text x="1114" y="386">함께 사진을 찍고<tspan x="1114" dy="26">캘린더에 남겨요</tspan></text>
+    </g>
+    <text x="640" y="477" text-anchor="middle" font-size="16" fill="#8b9a94">오늘의 작은 성취가 내일의 양치로 이어집니다.</text>
+  </g>
+</svg>
