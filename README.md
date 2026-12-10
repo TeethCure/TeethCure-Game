@@ -112,7 +112,7 @@ flowchart LR
 ## 기술 구조
 
 ```mermaid
-flowchart TB
+flowchart LR
     subgraph APP[Android 앱]
         CAMERA[CameraX] --> VISION[MediaPipe 손 · 얼굴 랜드마크]
         VISION --> ANALYZER[양치 동작 분석]
