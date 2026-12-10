@@ -8,7 +8,7 @@
 
 **아이들의 양치 시간을 모험으로 바꾸는 에듀테인먼트 Android 앱**
 
-[프로젝트 발표자료](https://canva.link/1ywixtqacow0k8b) · [서비스 흐름](#서비스-흐름) · [핵심 기능](#핵심-기능) · [기술 구조](#기술-구조)
+[프로젝트 발표자료](https://canva.link/xbj7njegf40b3dn) · [서비스 흐름](#서비스-흐름) · [핵심 기능](#핵심-기능) · [기술 구조](#기술-구조)
 
 </div>
 
@@ -174,7 +174,7 @@ flowchart LR
 
 ## 프로젝트 문서
 
-- [서비스 발표자료](https://canva.link/1ywixtqacow0k8b)
+- [서비스 발표자료](https://canva.link/xbj7njegf40b3dn)
 - [Android 포팅 매뉴얼](./teeth-cure/exec/FE_PORTING_MANUAL.md)
 - [Backend 포팅 매뉴얼](./teeth-cure/exec/BE_PORTING_MANUAL.md)
 - [데이터베이스 테이블 구조](./teeth-cure/exec/backup_teeth-cure-db.sql)
