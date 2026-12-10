@@ -179,10 +179,13 @@ flowchart LR
 - [Backend 포팅 매뉴얼](./teeth-cure/exec/BE_PORTING_MANUAL.md)
 - [데이터베이스 테이블 구조](./teeth-cure/exec/backup_teeth-cure-db.sql)
 
-## 팀 매직포스
+## 💁‍♂️ 프로젝트 팀원
 
-**14기 대전 특화 프로젝트 B208**
+**팀 매직포스 · 14기 대전 특화 프로젝트 B208**
 
-정성윤 · 김소원 · 김은주 · 손규범 · 이서연 · 한가희
+| **AI/BE** | **AI/FE** | **PM/AI** | **FE** | **BE/Infra** | **FE/DA** |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| <img src="https://github.com/JeongSeong.png?size=120" width="100" height="100" alt="정성윤 프로필" /> | <img src="https://github.com/Dae12-Han.png?size=120" width="100" height="100" alt="김소원 프로필" /> | <img src="https://github.com/noachilles.png?size=120" width="100" height="100" alt="김은주 프로필" /> | <img src="https://github.com/SonGyuBeom.png?size=120" width="100" height="100" alt="손규범 프로필" /> | <img src="https://github.com/SeoYeonLee12.png?size=120" width="100" height="100" alt="이서연 프로필" /> | <img src="https://github.com/gahuily.png?size=120" width="100" height="100" alt="한가희 프로필" /> |
+| [정성윤](https://github.com/JeongSeong) | [김소원](https://github.com/Dae12-Han) | [김은주](https://github.com/noachilles) | [손규범](https://github.com/SonGyuBeom) | [이서연](https://github.com/SeoYeonLee12) | [한가희](https://github.com/gahuily) |
 
 아이들의 안전한 티스티스별 모험을 돕습니다.
